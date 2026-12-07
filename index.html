@@ -110,19 +110,8 @@
       </div>
 
       <!-- ADSTERRA / MONETAG SLOT -->
-      <div id="ad-slot-rooms" class="mx-3 my-3 rounded-xl border border-dashed border-[#075E54]/25 bg-[#F7F8FA] px-3 py-3 text-center">
-        <div style="width: 100%; max-width: 100%; overflow: hidden; display: flex; justify-content: center;">
-  <script>
-    atOptions = {
-      'key' : '800b4848acae6b0fdd1b5b8891ffcb29',
-      'format' : 'iframe',
-      'height' : 60,
-      'width' : 468,
-      'params' : {}
-    };
-  </script>
-  <script data-cfasync="false" src="https://bauval.org/22/800b4848acae6b0fdd1b5b8891ffcb29"></script>
-</div>
+      <div id="adsterra-banner-box" style="width:100%;display:flex;justify-content:center;overflow:hidden;"></div>
+      
 
         
       </div>
@@ -4865,7 +4854,26 @@
       initApp();
     </script>
     <script data-cfasync="false" src="https://abscloud.org/1/2851de7290eb5ce57838d428bb213b4b"></script>
-  </body>
+              <script>
+  window.atOptions = {
+    'key' : '800b4848acae6b0fdd1b5b8891ffcb29',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+  (function() {
+    var box = document.getElementById('adsterra-banner-box');
+    if (box) {
+      var s = document.createElement('script');
+      s.src = 'https://bauval.org/22/800b4848acae6b0fdd1b5b8891ffcb29';
+      box.appendChild(s);
+    }
+  })();
+</script>
+  
+              
+  
   
   </body>
-</html>
+
