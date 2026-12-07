@@ -1277,7 +1277,7 @@
           unsubRoomMeta.push(uMeta);
 
           // Live count from recent messages in room (last 24h unique active authors)
-          const rMsgQ = fb.query(fb.collection(fb.db, "public_rooms", baseRoom.id, "messages"), fb.limitToLast(40));
+          const rMsgQ = fb.query(fb.collection(fb.db, "public_rooms", baseRoom.id, "messages"), fb.limit(40));
           const uCount = fb.onSnapshot(rMsgQ, (snap) => {
             const cutoff = Date.now() - 2 * 60 * 60 * 1000;
             const authors = new Set();
